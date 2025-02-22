@@ -25,7 +25,5 @@ A continuación, se incluye un video explicativo que detalla:
 **Ver el video:**  
 [![Video Explicativo](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
 
-> **Nota:** Reemplaza `VIDEO_ID` con el identificador correspondiente del video en YouTube o la URL donde esté alojado.
-
 ## 5. Conclusión  
 Esta sección sirve como recurso complementario para comprender en profundidad el funcionamiento de los modelos, su desempeño y las metodologías empleadas en el análisis. Se invita a revisar tanto los archivos CSV como el video para obtener una visión completa del proyecto.
