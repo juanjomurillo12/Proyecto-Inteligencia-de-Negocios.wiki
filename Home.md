@@ -33,6 +33,7 @@ A continuación, se incluye un video explicativo que detalla:
 
 ***Líder de Datos:*** Rodrigo Paz Londoño.
 * Puntaje: 33,33.
+
 _***Líder de Proyecto:***_ Juan José Murillo Aristizabal.
 * Puntaje: 33,33.
 
