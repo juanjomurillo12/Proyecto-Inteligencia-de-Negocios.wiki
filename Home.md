@@ -37,14 +37,17 @@ En general, la limpieza de datos fue el mayor reto ya que, toma demasiado tiempo
 * Puntaje: 33,33.
 * Dedicación semanal: 6 horas.
 * Algoritmo implementado: Red neuronal.
+* Rol: El líder de datos debe hacer la limpieza y perfilamiento de estos con la finalidad de que los demás trabajen sobre los datos adecuados. Además, su deber incluye gestionar la generación de los archivos con las predicciones. 
 
 _***Líder de Proyecto:***_ Juan José Murillo Aristizábal.
 * Puntaje: 33,33.
 * Dedicación semanal: 10 horas.
 * Algoritmo implementado: Regresión logística.
+* Rol: El líder de proyecto es el encargado de distribuir y asignar las tareas. Adicionalmente, debe tomar las dediciones fínales, asegurarse de que el repositorio cuente con todos los entregables y subir el link en la actividad correspondiente.
 
 _***Líder de Analítica:***_ Manolo Hernandez Rojas.
 * Puntaje: 33,33.
 * Dedicación semanal: 5 horas.
 * Algoritmo implementado: Árbol de decisión.
+* Rol: El líder de analítica debe revisar las métricas arrojadas por todos los algoritmos para indicar cual es el mejor. Además, debe presentar los resultados y dar las recomendaciones finales al cliente.
 
