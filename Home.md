@@ -10,7 +10,7 @@ Se han generado archivos CSV para cada uno de los tres modelos, los cuales conti
 - **Probabilidades (opcional):** Valores de probabilidad o score de la predicción, si el modelo lo proporciona.
 
 **Listado de Archivos CSV:**  
-- `predicciones_modelo_1.csv` – Modelo basado en [método/algoritmo específico].  
+- `predicciones_modelo_1.csv` – Modelo basado en [fake_news_predictions_decision_tree.csv](https://github.com/juanjomurillo12/Proyecto-Inteligencia-de-Negocios/blob/main/fake_news_predictions_decision_tree.csv).  
 - `predicciones_modelo_2.csv` – Modelo basado en [método/algoritmo específico].  
 - `predicciones_modelo_3.csv` – Modelo basado en [método/algoritmo específico].
 
