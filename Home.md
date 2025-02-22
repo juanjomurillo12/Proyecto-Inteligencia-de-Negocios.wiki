@@ -31,7 +31,7 @@ A continuación, se incluye un video explicativo que detalla:
 
 ## 4. Trabajo en Equipo
 
-_____***Líder de Datos:***__ ___Rodrigo Paz Londoño.
+***Líder de Datos:***Rodrigo Paz Londoño.
 
 _***Líder de Proyecto:***_ Juan José Murillo Aristizabal.
 
