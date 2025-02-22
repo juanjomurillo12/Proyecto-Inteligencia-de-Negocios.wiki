@@ -34,11 +34,14 @@ A continuación, se incluye un video explicativo que detalla:
 ***Líder de Datos:*** Rodrigo Paz Londoño.
 * Puntaje: 33,33.
 * Dedicación semanal: 6 horas.
+* Algoritmo implementado: Red neuronal.
 
-_***Líder de Proyecto:***_ Juan José Murillo Aristizabal.
+_***Líder de Proyecto:***_ Juan José Murillo Aristizábal.
 * Puntaje: 33,33.
 * Dedicación semanal: 10 horas.
+* Algoritmo implementado: Regresión logística.
 
 _***Líder de Analítica:***_ Manolo Hernandez Rojas.
 * Puntaje: 33,33.
 * Dedicación semanal: 5 horas.
+* Algoritmo implementado: Árbol de decisión.
