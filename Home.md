@@ -1,9 +1,12 @@
 # Predicciones de Modelos y Video Explicativo
+## 1. Documentación del proceso de aprendizaje automático
+En esta sección se encuentra el CANVA de ml desarrollado por el equipo.
+[documentación](https://github.com/juanjomurillo12/Proyecto-Inteligencia-de-Negocios/blob/main/CanvasML.pdf)
 
-## 1. Introducción  
+## 2. Introducción  
 En esta sección se recopilan las predicciones obtenidas de tres modelos distintos aplicados al mismo conjunto de datos. Además, se incluye un video explicativo que detalla el proceso completo de análisis, entrenamiento y evaluación de los modelos. Al final, se hace un análisis del trabajo desarrollado por el equipo.
 
-## 2. Archivos CSV con Predicciones  
+## 3. Archivos CSV con Predicciones  
 Se han generado archivos CSV para cada uno de los tres modelos, los cuales contienen:  
 - **ID de la noticia:** Identificador único de cada entrada. 
 - **Titulo:** Titulo de la noticia. 
@@ -20,7 +23,7 @@ Se han generado archivos CSV para cada uno de los tres modelos, los cuales conti
 
 
 
-## 3. Video Explicativo  
+## 4. Video Explicativo  
 A continuación, se incluye un video explicativo que detalla:  
 - El proceso de extracción y preprocesamiento de datos.  
 - La construcción del pipeline y el entrenamiento de los modelos.  
@@ -29,8 +32,7 @@ A continuación, se incluye un video explicativo que detalla:
 **Ver el video:**  
 [![Video Explicativo](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
 
-## 4. Trabajo en Equipo
-
+## 5. Trabajo en Equipo
 En general, la limpieza de datos fue el mayor reto ya que, toma demasiado tiempo y esto dificultaba probar cambios y nuevas implementaciones en el código. Por otro lado, el alto uso de librerías fue un desafío porque en ocasiones se presentaban errores asociadas a estas y la solución no era tan intuitiva y requería hacer investigación adicional. Respecto al uso de ChatGPT, esta herramienta fue usada para manejar más eficientemente las librerías necesarias para llevar a cabo los algoritmos. Además, fue usada para implementar la red neuronal que no es un algoritmo que se haya en visto en clase y, por lo tanto, se desconocía como era su implementación. A continuación, se detallan los aportes, funciones y dedicación de cada uno de los integrantes.
 
 ***Líder de Datos:*** Rodrigo Paz Londoño.
