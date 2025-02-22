@@ -1,6 +1,6 @@
 # Predicciones de Modelos y Video Explicativo
 ## 1. Documentación del proceso de aprendizaje automático
-En esta sección se encuentra el CANVA de ml desarrollado por el equipo.
+En esta sección se encuentra el CANVA de ml implementado por el equipo.
 [documentación](https://github.com/juanjomurillo12/Proyecto-Inteligencia-de-Negocios/blob/main/CanvasML.pdf)
 
 ## 2. Introducción  
