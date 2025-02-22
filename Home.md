@@ -1,4 +1,4 @@
-# Poryecto Analítica de Texto
+# Proyecto Analítica de Texto
 
 ## 1. Documentación del proceso de aprendizaje automático
 En esta sección se encuentra el CANVA de ml implementado por el equipo.
