@@ -1,7 +1,7 @@
 # Predicciones de Modelos y Video Explicativo
 
 ## 1. Introducción  
-En esta sección se recopilan las predicciones obtenidas de tres modelos distintos aplicados al mismo conjunto de datos. Además, se incluye un video explicativo que detalla el proceso completo de análisis, entrenamiento y evaluación de los modelos.
+En esta sección se recopilan las predicciones obtenidas de tres modelos distintos aplicados al mismo conjunto de datos. Además, se incluye un video explicativo que detalla el proceso completo de análisis, entrenamiento y evaluación de los modelos. Al final, se hace un análisis del trabajo desarrollado por el equipo.
 
 ## 2. Archivos CSV con Predicciones  
 Se han generado archivos CSV para cada uno de los tres modelos, los cuales contienen:  
