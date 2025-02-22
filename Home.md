@@ -31,6 +31,8 @@ A continuación, se incluye un video explicativo que detalla:
 
 ## 4. Trabajo en Equipo
 
+En general, la limpieza de datos fue el mayor reto ya que, toma demasiado tiempo y esto dificultaba probar cambios y nuevas implementaciones en el código. Por otro lado, el alto uso de librerías fue un desafío porque en ocasiones se presentaban errores asociadas a estas y la solución no era tan intuitiva y requería hacer investigación adicional. Respecto al uso de ChatGPT, esta herramienta fue usada para manejar más eficientemente las librerías necesarias para llevar a cabo los algoritmos. Además, fue usada para implementar la red neuronal que no es un algoritmo que se haya en visto en clase y, por lo tanto, se desconocía como era su implementación.  
+
 ***Líder de Datos:*** Rodrigo Paz Londoño.
 * Puntaje: 33,33.
 * Dedicación semanal: 6 horas.
