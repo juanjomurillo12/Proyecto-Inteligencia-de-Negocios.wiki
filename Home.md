@@ -45,3 +45,4 @@ _***Líder de Analítica:***_ Manolo Hernandez Rojas.
 * Puntaje: 33,33.
 * Dedicación semanal: 5 horas.
 * Algoritmo implementado: Árbol de decisión.
+
