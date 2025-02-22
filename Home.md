@@ -1,7 +1,7 @@
 # Predicciones de Modelos y Video Explicativo
 *Estudiante 1:* Rodrigo Paz Londoño.
 
-*Estudiante 2:*Juan José Murillo Aristizabal.
+*Estudiante 2:* Juan José Murillo Aristizabal.
 
 *Estudiante 3:* Manolo Hernandez Rojas.
 ## 1. Introducción  
