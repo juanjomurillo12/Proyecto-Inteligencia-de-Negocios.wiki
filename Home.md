@@ -12,7 +12,7 @@ Se han generado archivos CSV para cada uno de los tres modelos, los cuales conti
 **Listado de Archivos CSV:**  
 - `fake_news_predictions_decision_tree.csv` – Modelo basado en [predicciones árbol de decisión](https://github.com/juanjomurillo12/Proyecto-Inteligencia-de-Negocios/blob/main/fake_news_predictions_decision_tree.csv).  
 - `fake_news_predictions_logistic_regression.csv` – Modelo basado en [predicciones regresión logística](https://github.com/juanjomurillo12/Proyecto-Inteligencia-de-Negocios/blob/main/fake_news_predictions_logistic_regression.csv).  
-- `fake_news_predictions_neural_network.csv` – Modelo basado en [predicciones red neuronal].
+- `fake_news_predictions_neural_network.csv` – Modelo basado en [predicciones red neuronal](https://github.com/juanjomurillo12/Proyecto-Inteligencia-de-Negocios/blob/main/fake_news_predictions_neural_network.csv).
 
 
 
