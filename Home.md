@@ -1,9 +1,5 @@
 # Predicciones de Modelos y Video Explicativo
-*Estudiante 1:* Rodrigo Paz Londoño.
 
-*Estudiante 2:* Juan José Murillo Aristizabal.
-
-*Estudiante 3:* Manolo Hernandez Rojas.
 ## 1. Introducción  
 En esta sección se recopilan las predicciones obtenidas de tres modelos distintos aplicados al mismo conjunto de datos. Además, se incluye un video explicativo que detalla el proceso completo de análisis, entrenamiento y evaluación de los modelos. Al final, se hace un análisis del trabajo desarrollado por el equipo.
 
@@ -34,3 +30,9 @@ A continuación, se incluye un video explicativo que detalla:
 [![Video Explicativo](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
 
 ## 4. Trabajo en Equipo
+
+*Líder de Datos:* Rodrigo Paz Londoño.
+
+*Líder de Proyecto* Juan José Murillo Aristizabal.
+
+*Líder de Analítica* Manolo Hernandez Rojas.
