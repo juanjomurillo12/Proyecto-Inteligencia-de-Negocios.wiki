@@ -5,9 +5,13 @@ En esta sección se recopilan las predicciones obtenidas de tres modelos distint
 
 ## 2. Archivos CSV con Predicciones  
 Se han generado archivos CSV para cada uno de los tres modelos, los cuales contienen:  
-- **ID de la noticia:** Identificador único de cada entrada.  
-- **Predicción del Modelo:** Etiqueta asignada (por ejemplo, 0 para noticias verdaderas y 1 para noticias falsas).  
-- **Probabilidades (opcional):** Valores de probabilidad o score de la predicción, si el modelo lo proporciona.
+- **ID de la noticia:** Identificador único de cada entrada. 
+- **Titulo:** Titulo de la noticia. 
+- **Descripción:** Descripción general de la noticia. 
+- **Fecha:** Fecha de la publicación de la noticia.
+- **Label:** Etiqueta binaria, donde el 0 representa noticias falsas y 1 las noticias verdaderas.  
+
+
 
 **Listado de Archivos CSV:**  
 - `fake_news_predictions_decision_tree.csv` – Modelo basado en [predicciones árbol de decisión](https://github.com/juanjomurillo12/Proyecto-Inteligencia-de-Negocios/blob/main/fake_news_predictions_decision_tree.csv).  
