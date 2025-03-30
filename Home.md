@@ -67,5 +67,6 @@ Entre los puntos a mejorar la siguiente entrega se tiene definir una herramienta
 ### 2. Página Web
 
 ### 3. Documento
+En el siguiente documento se encuentra la solución a las preguntas y la sección de trabajo en equipo. [Enlace](https://github.com/juanjomurillo12/Proyecto-Inteligencia-de-Negocios/blob/main/DocumentoBI.pdf)
 
 ### 4. Video
