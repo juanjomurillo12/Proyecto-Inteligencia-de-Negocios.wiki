@@ -1,13 +1,13 @@
 # Proyecto Analítica de Texto
-
-## 1. Documentación del proceso de aprendizaje automático
+##Etapa 1
+# 1. Documentación del proceso de aprendizaje automático
 En esta sección se encuentra el CANVA de ml implementado por el equipo.
 [documentación](https://github.com/juanjomurillo12/Proyecto-Inteligencia-de-Negocios/blob/main/CanvasML.pdf)
 
-## 2. Introducción  
+# 2. Introducción  
 En esta sección se recopilan las predicciones obtenidas de tres modelos distintos aplicados al mismo conjunto de datos. Además, se incluye un video explicativo que detalla el proceso completo de análisis, entrenamiento y evaluación de los modelos. Al final, se hace un análisis del trabajo desarrollado por el equipo.
 
-## 3. Archivos CSV con Predicciones  
+# 3. Archivos CSV con Predicciones  
 Se han generado archivos CSV para cada uno de los tres modelos, los cuales contienen:  
 - **ID de la noticia:** Identificador único de cada entrada. 
 - **Titulo:** Titulo de la noticia. 
@@ -26,7 +26,7 @@ Se han generado archivos CSV para cada uno de los tres modelos, los cuales conti
 
 
 
-## 4. Video Explicativo  
+# 4. Video Explicativo  
 A continuación, se incluye un video explicativo que detalla:  
 - El proceso de extracción y preprocesamiento de datos.  
 - La construcción del pipeline y el entrenamiento de los modelos.  
@@ -37,7 +37,7 @@ https://github.com/user-attachments/assets/b0962572-9244-4294-836a-4cb0892241f3
 
 
 
-## 5. Trabajo en Equipo
+# 5. Trabajo en Equipo
 En general, la limpieza de datos fue el mayor reto ya que, toma demasiado tiempo y esto dificultaba probar cambios y nuevas implementaciones en el código. Por otro lado, el alto uso de librerías fue un desafío porque en ocasiones se presentaban errores asociadas a estas y la solución no era tan intuitiva y requería hacer investigación adicional. Respecto al uso de ChatGPT, esta herramienta fue usada para manejar más eficientemente las librerías necesarias para llevar a cabo los algoritmos. Además, fue usada para implementar la red neuronal que no es un algoritmo que se haya en visto en clase y, por lo tanto, se desconocía como era su implementación. A continuación, se detallan los aportes, funciones y dedicación de cada uno de los integrantes.
 
 ***Líder de Datos:*** Rodrigo Paz Londoño.
@@ -59,3 +59,5 @@ _***Líder de Analítica:***_ Manolo Hernandez Rojas.
 * Rol: El líder de analítica debe revisar las métricas arrojadas por todos los algoritmos para indicar cual es el mejor. Además, debe presentar los resultados y dar las recomendaciones finales al cliente.
 
 Entre los puntos a mejorar la siguiente entrega se tiene definir una herramienta de trabajo desde el inicio ya que en el transcurso del proyecto se hizo un cambio. A pesar de la distribución de roles, se considera una distribución de la carga más equitativa para futuras entregas ya que estuvo un poco desbalanceada. No obstante, el mayor punto de mejora va a ser usar una herramienta colaborativa porque en esta entrega cada uno entrego su parte para después incorporarlas, lo que causo que se necesitara hacer correcciones para adaptar lo que ya se había hecho.
+
+## Etapa 2
