@@ -62,8 +62,10 @@ Entre los puntos a mejorar la siguiente entrega se tiene definir una herramienta
 
 ## Etapa 2
 
-### API
+### 1. API
 
-### Página Web
+### 2. Página Web
 
-### Documento
+### 3. Documento
+
+### 4. Video
