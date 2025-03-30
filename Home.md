@@ -67,6 +67,7 @@ Entre los puntos a mejorar la siguiente entrega se tiene definir una herramienta
 [Repositorio API](https://github.com/juanjomurillo12/API_BI)
 
 ### 2. Página Web
+[Repositorio página](https://github.com/juanjomurillo12/PROYECTO1_FRONTEND_BI)
 
 ### 3. Documento
 En el siguiente documento se encuentra la solución a las preguntas y la sección de trabajo en equipo. [Enlace](https://github.com/juanjomurillo12/Proyecto-Inteligencia-de-Negocios/blob/main/DocumentoBI.pdf)
