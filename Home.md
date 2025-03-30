@@ -26,7 +26,7 @@ Se han generado archivos CSV para cada uno de los tres modelos, los cuales conti
 
 
 
-# 4. Video Explicativo  
+### 4. Video Explicativo  
 A continuación, se incluye un video explicativo que detalla:  
 - El proceso de extracción y preprocesamiento de datos.  
 - La construcción del pipeline y el entrenamiento de los modelos.  
@@ -61,3 +61,9 @@ _***Líder de Analítica:***_ Manolo Hernandez Rojas.
 Entre los puntos a mejorar la siguiente entrega se tiene definir una herramienta de trabajo desde el inicio ya que en el transcurso del proyecto se hizo un cambio. A pesar de la distribución de roles, se considera una distribución de la carga más equitativa para futuras entregas ya que estuvo un poco desbalanceada. No obstante, el mayor punto de mejora va a ser usar una herramienta colaborativa porque en esta entrega cada uno entrego su parte para después incorporarlas, lo que causo que se necesitara hacer correcciones para adaptar lo que ya se había hecho.
 
 ## Etapa 2
+
+### API
+
+### Página Web
+
+### Documento
